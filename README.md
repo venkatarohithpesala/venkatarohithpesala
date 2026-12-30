@@ -95,6 +95,7 @@ Also built: [Portfolio site](https://github.com/venkatarohithpesala/portfolio) (
 <p><a href="https://github.com/venkatarohithpesala/dotenv-lens/releases/tag/v0.3.0">v0.3.0: Missing variable warnings</a><br><sub>DotEnv Lens</sub></p>
 <p><a href="https://github.com/venkatarohithpesala/dotenv-lens/releases/tag/v0.2.0">v0.2.0: Values on hover</a><br><sub>DotEnv Lens</sub></p>
 <p><a href="https://github.com/venkatarohithpesala/dotenv-lens/releases/tag/v0.1.0">v0.1.0: Compare .env with a template</a><br><sub>DotEnv Lens</sub></p>
+
 <!-- RELEASES:END -->
 
 </td>
