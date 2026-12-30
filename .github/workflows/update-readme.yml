@@ -1,0 +1,37 @@
+name: Update README lists
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest releases
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: RELEASES
+          feed_list: "https://github.com/venkatarohithpesala/dotenv-lens/releases.atom"
+          max_post_count: 3
+          item_exec: 'const names = { "v0.2.0": "v0.2.0: Values on hover", "v0.1.0": "v0.1.0: Compare .env with a template" }; if (names[post.title]) { post.title = names[post.title]; }'
+          template: '<p><a href="$url">$title</a><br><sub>DotEnv Lens</sub></p>$newline'
+          tag_post_pre_newline: true
+          commit_message: "Update latest releases"
+
+      - name: Latest writing
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: WRITING
+          feed_list: "https://dev.to/feed/venkatarohithpesala"
+          max_post_count: 3
+          template: '<p><a href="$url">$title</a><br><sub>Dev.to, $date</sub></p>$newline'
+          date_format: "mmm d, yyyy"
+          tag_post_pre_newline: true
+          commit_message: "Update latest writing"
