@@ -105,6 +105,7 @@ Also built: [Portfolio site](https://github.com/venkatarohithpesala/portfolio) (
 
 <!-- WRITING:START -->
 <p><a href="https://dev.to/venkatarohithpesala/how-to-see-your-env-values-in-vs-code-without-opening-the-file-3a71">How to see your .env values in VS Code without opening the file</a><br><sub>Dev.to, Nov 2, 2026</sub></p>
+
 <!-- WRITING:END -->
 
 </td>
